@@ -38,7 +38,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Update payara from 6.2025.11 to 7.2026.9
 - Update postgresql driver from 42.7.11 to 42.7.14 [postgresql release notes](https://jdbc.postgresql.org/changelogs/)
 - Update rewrite-maven-plugin from 6.30.0 to 6.46.1
-- Update rewrite-migrate-java from 3.34.1 to 3.42.2
+- Update rewrite-migrate-java from 3.34.1 to 3.42.1
 - Update slf4j from 1.7.36 to 2.0.19
 - Update smallrye-graphql-servlet and smallrye-graphql-ui-graphiql from 2.18.1 to 2.18.6
 - Update snakeyaml from 2.5 to 2.7
